@@ -6,7 +6,9 @@ Você pode editar esta lista quando quiser: reordenar, trocar ou incluir temas e
 
 ## Próximos
 
-_(fila vazia: mande temas pelo thread ou edite aqui)_
+### O orgulho e a humildade
+Gênesis 11.1-9 · Daniel 4.28-37 · Lucas 18.9-14 · Filipenses 2.1-11 · Tiago 4.1-10 · João 13.1-17 · Isaías 57.15
+_(Semana já escrita: o texto está no commit 5b8a6b0, em semanas/09.html. Dá para reaproveitar quando a fila for usada.)_
 
 ## Publicados
 
@@ -18,4 +20,4 @@ _(fila vazia: mande temas pelo thread ou edite aqui)_
 - Semana 6: Arrependimento: voltar de verdade, tema da fila (sem culto; Salmo 51, 2 Samuel 12, Lucas 15 e 19, Joel 2, 2 Coríntios 7, 1 João 1)
 - Semana 7: Lobos ou ovelhas?, a partir da pregação do culto de 22/11/2026, pregador Gabriel Mendes (Mateus 7, João 10, Gálatas 5, Salmo 23, Hebreus 12, Ezequiel 34, João 15 e 21, Isaías 53)
 - Semana 8: Escravos por amor, a partir da pregação do culto de 29/11/2026, pregadora Manuella (Êxodo 21, Lucas 15, Gálatas 5 e 6, Filipenses 3, Mateus 10, Josué 24, Salmo 40, Romanos 6, Êxodo 12)
-- Semana 9: O orgulho e a humildade, tema da fila (sem culto; Gênesis 11, Daniel 4, Lucas 18, Tiago 4, João 13, Filipenses 2, Isaías 57, Mateus 11)
+- Semana 9: Pequenas concessões, grandes consequências, culto de 6/12 com o pastor Rodrigo (Êxodo 5, 8 e 10; 2 Pedro 2; Hebreus 2; Deuteronômio 6; 2 Coríntios 9)
