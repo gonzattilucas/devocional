@@ -21,3 +21,4 @@ _(Semana já escrita: o texto está no commit 5b8a6b0, em semanas/09.html. Dá p
 - Semana 7: Lobos ou ovelhas?, a partir da pregação do culto de 22/11/2026, pregador Gabriel Mendes (Mateus 7, João 10, Gálatas 5, Salmo 23, Hebreus 12, Ezequiel 34, João 15 e 21, Isaías 53)
 - Semana 8: Escravos por amor, a partir da pregação do culto de 29/11/2026, pregadora Manuella (Êxodo 21, Lucas 15, Gálatas 5 e 6, Filipenses 3, Mateus 10, Josué 24, Salmo 40, Romanos 6, Êxodo 12)
 - Semana 9: Pequenas concessões, grandes consequências, culto de 6/12 com o pastor Rodrigo (Êxodo 5, 8 e 10; 2 Pedro 2; Hebreus 2; Deuteronômio 6; 2 Coríntios 9)
+- Semana 10: Esse é o meu caminho, e nele eu vou, culto de 13/12 com Pedro Paulo (Salmo 25; João 14; Jonas 1; Gênesis 9, 10 e 13; Jó 1 e 42; Tiago 5; Josué 3; Salmo 90)
